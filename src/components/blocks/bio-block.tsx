@@ -113,7 +113,7 @@ export async function BioBlock({ block }: { block: BioBlockType }) {
 
       <style>{`
         .about-body p { color: var(--color-ink-2); }
-        .about-body > p:first-child {
+        .about-body p:first-of-type {
           font-size: var(--text-h3);
           line-height: var(--text-h3--line-height);
           letter-spacing: var(--text-h3--letter-spacing);
