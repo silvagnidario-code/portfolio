@@ -41,7 +41,7 @@ export async function BioBlock({ block }: { block: BioBlockType }) {
     <BlockSection settings={settings}>
       <header className="page-margin">
         {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
-        <h1 className="mt-24 text-display text-balance" data-reveal={reveal('lines')}>
+        <h1 className="mt-24 pb-[0.12em] text-display text-balance" data-reveal={reveal('lines')}>
           {heading}
         </h1>
         <p className="mt-32 flex flex-wrap gap-x-32 gap-y-8 border-t border-line pt-16 font-mono text-caption uppercase text-ink-muted">
