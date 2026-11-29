@@ -280,5 +280,21 @@
     "copy": "copy",
     "copied": "Email copied ✓",
     "copiedStatus": "Email address copied to the clipboard"
+  },
+  "About": {
+    "role": "Freelance visual creator",
+    "available": "Available for new projects",
+    "photoCaption": "Away from the desk",
+    "cta": "Got a project? Write to me",
+    "facts": {
+      "baseLabel": "Based in",
+      "base": "Bologna, Italy",
+      "experienceLabel": "Experience",
+      "experience": "More than ten years",
+      "disciplinesLabel": "Disciplines",
+      "disciplines": "Visual identity, photography, video, 3D, digital design",
+      "languagesLabel": "Languages",
+      "languages": "Italian, English"
+    }
   }
 }

@@ -280,5 +280,21 @@
     "copy": "复制",
     "copied": "邮箱已复制 ✓",
     "copiedStatus": "邮箱地址已复制到剪贴板"
+  },
+  "About": {
+    "role": "自由视觉创作者",
+    "available": "可承接新项目",
+    "photoCaption": "工作室之外",
+    "cta": "有项目吗？写信给我",
+    "facts": {
+      "baseLabel": "所在地",
+      "base": "意大利博洛尼亚",
+      "experienceLabel": "经验",
+      "experience": "十余年",
+      "disciplinesLabel": "领域",
+      "disciplines": "视觉形象、摄影、视频、3D、数字设计",
+      "languagesLabel": "语言",
+      "languages": "意大利语、英语"
+    }
   }
 }

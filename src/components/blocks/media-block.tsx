@@ -27,7 +27,14 @@ function Caption({ children }: { children?: string | null }) {
  * gated by the editor's own `settings.animate` toggle, same as `rise` always
  * was.
  */
-export function MediaBlock({ block }: { block: MediaBlockType }) {
+export function MediaBlock({
+  block,
+  videoControls = false,
+}: {
+  block: MediaBlockType
+  /** Looping videos are silent decoration by default; a gallery of videos to watch shows the player. */
+  videoControls?: boolean
+}) {
   const { variant, items, video, poster, before, after, caption, settings } = block
   const reveal = (kind: 'blur' | 'mask') => (settings?.animate ? kind : undefined)
 
@@ -45,7 +52,7 @@ export function MediaBlock({ block }: { block: MediaBlockType }) {
                 src={video.url}
                 mimeType={video.mimeType}
                 className="block h-auto max-h-[80vh] w-auto max-w-full rounded-glass-lg"
-                controls={false}
+                controls={videoControls}
                 poster={typeof poster === 'object' ? (poster?.url ?? undefined) : undefined}
               />
             ) : (
