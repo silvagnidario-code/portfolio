@@ -32,7 +32,11 @@ export function MediaBlock({
   videoControls = false,
 }: {
   block: MediaBlockType
-  /** Looping videos are silent decoration by default; a gallery of videos to watch shows the player. */
+  /**
+   * Looping videos are silent decoration by default. In a gallery of videos
+   * to watch (e.g. the reel) a video with a caption gets the player; one
+   * without a caption (e.g. a logo animation) stays a clean loop.
+   */
   videoControls?: boolean
 }) {
   const { variant, items, video, poster, before, after, caption, settings } = block
@@ -52,7 +56,7 @@ export function MediaBlock({
                 src={video.url}
                 mimeType={video.mimeType}
                 className="block h-auto max-h-[80vh] w-auto max-w-full rounded-glass-lg"
-                controls={videoControls}
+                controls={videoControls && Boolean(caption)}
                 poster={typeof poster === 'object' ? (poster?.url ?? undefined) : undefined}
               />
             ) : (
