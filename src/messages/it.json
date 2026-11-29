@@ -280,5 +280,21 @@
     "copy": "copia",
     "copied": "Email copiata ✓",
     "copiedStatus": "Indirizzo email copiato negli appunti"
+  },
+  "About": {
+    "role": "Visual creator freelance",
+    "available": "Disponibile per nuovi progetti",
+    "photoCaption": "Fuori dallo studio",
+    "cta": "Hai un progetto? Scrivimi",
+    "facts": {
+      "baseLabel": "Base",
+      "base": "Bologna, Italia",
+      "experienceLabel": "Esperienza",
+      "experience": "Oltre dieci anni",
+      "disciplinesLabel": "Discipline",
+      "disciplines": "Identità visiva, fotografia, video, 3D, design digitale",
+      "languagesLabel": "Lingue",
+      "languages": "Italiano, inglese"
+    }
   }
 }

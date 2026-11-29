@@ -268,7 +268,7 @@ export default async function CaseStudyPage({ params }: PageProps) {
         </BlockSection>
       ) : null}
 
-      <RenderBlocks blocks={project.gallery} locale={locale} />
+      <RenderBlocks blocks={project.gallery} locale={locale} videoControls />
 
       {team.length > 0 ||
       (project.partners ?? []).length > 0 ||

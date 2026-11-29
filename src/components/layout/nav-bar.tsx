@@ -94,7 +94,7 @@ export function NavBar({ locale, wordmark, logo, items }: NavBarProps) {
   )
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-surface/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-line/40 bg-surface/[0.08] backdrop-blur-xl backdrop-saturate-150">
       <nav
         aria-label={t('menuLabel')}
         className="page-margin flex min-h-[4.25rem] items-center justify-between gap-24"
@@ -146,7 +146,7 @@ export function NavBar({ locale, wordmark, logo, items }: NavBarProps) {
       <div
         id={menuId}
         hidden={!open}
-        className="page-margin border-t border-line bg-surface pb-32 tablet:hidden"
+        className="page-margin border-t border-line/40 bg-surface/90 pb-32 backdrop-blur-xl tablet:hidden"
       >
         <ul className="flex flex-col">
           {items.map((item) => (

@@ -28,7 +28,12 @@ type NarrativeBlock = NonNullable<Project['execution']>[number]
  * than crashing the page: content added in the admin panel before its renderer
  * exists should leave a hole, not a stack trace.
  */
-function renderBlock(block: LayoutBlock | NarrativeBlock, locale: Locale, isPage: boolean) {
+function renderBlock(
+  block: LayoutBlock | NarrativeBlock,
+  locale: Locale,
+  isPage: boolean,
+  videoControls: boolean,
+) {
   switch (block.blockType) {
     case 'hero':
       return <Hero block={block} />
@@ -37,7 +42,7 @@ function renderBlock(block: LayoutBlock | NarrativeBlock, locale: Locale, isPage
     case 'projectGrid':
       return <ProjectGrid block={block} locale={locale} />
     case 'media':
-      return <MediaBlock block={block} />
+      return <MediaBlock block={block} videoControls={videoControls} />
     case 'liveEmbed':
       return <LiveEmbedBlock block={block} />
     case 'model3d':
@@ -71,18 +76,21 @@ export function RenderBlocks({
   blocks,
   locale,
   isPage = false,
+  videoControls = false,
 }: {
   blocks?: Array<LayoutBlock | NarrativeBlock> | null
   locale: Locale
   /** True for a page composed in the CMS, false inside a case study. */
   isPage?: boolean
+  /** Show the player controls on looping videos (e.g. a reel to watch). */
+  videoControls?: boolean
 }) {
   if (!blocks || blocks.length === 0) return null
   return (
     <>
       {blocks.map((block, index) => (
         <div key={block.id ?? `${block.blockType}-${index}`}>
-          {renderBlock(block, locale, isPage)}
+          {renderBlock(block, locale, isPage, videoControls)}
         </div>
       ))}
     </>
